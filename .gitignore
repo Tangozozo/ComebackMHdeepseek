@@ -1,5 +1,6 @@
 # Assets propriétaires Mattel (SWF, XML, images, HTML d'archive) et binaires Ruffle vendored
 site/
+data/
 missing.log
 node_modules/
 .DS_Store
