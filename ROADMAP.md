@@ -20,7 +20,7 @@
 |---|---|---|---|
 | **A. Fondation, Traçabilité, Coque 2013 & Perf** | Phases 1–4 | **Fait (4/4 — 100 %)** | **P0** |
 | **B. 24 Fiches Bios & Boîte `Friends:` native** | Phases 5–8 + 8 bis | **Fait (4/4) · Polish 1:1 (8 bis) planifié** | **P0** |
-| **C. Accueil `/home` 100 % rempli (CDA, iCoffin, MP3)** | Phases 9–11 | En cours (Phase 9 faite : carrousel CDA 4 slides · Phase 10 faite : 24 icônes iCoffin + /scream_deck/xml) | **P1** |
+| **C. Accueil `/home` 100 % rempli (CDA, iCoffin, MP3)** | Phases 9–11 | En cours (Phase 9 faite : carrousel CDA 4 slides · Phase 9 bis faite : datamining forensique 84 ressources · Phase 10 faite : 24 icônes iCoffin + /scream_deck/xml) | **P1** |
 | **D. 21+ Mini-Jeux Officiels (`/games`)** | Phases 12–14 | Partiel (6/24 testés en live) | **P1** |
 | **E. 6 Onglets Menu 100 % Interactifs (sans modales génériques)** | Phases 15–20 | En cours (Fearbook 70 %, 5 autres à refondre) | **P1** |
 | **F. Vidéos G1, Persistance `profile.json` & VF** | Phases 21–23 | À faire | **P2** |
