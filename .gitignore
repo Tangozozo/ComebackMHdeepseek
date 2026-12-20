@@ -5,3 +5,6 @@ missing.log
 node_modules/
 .DS_Store
 Thumbs.db
+# Logs du serveur local (ne pas committer)
+server.log
+server.err

@@ -20,7 +20,7 @@
 |---|---|---|---|
 | **A. Fondation, Traçabilité, Coque 2013 & Perf** | Phases 1–4 | **Fait (4/4 — 100 %)** | **P0** |
 | **B. 24 Fiches Bios & Boîte `Friends:` native** | Phases 5–8 + 8 bis | **Fait (4/4) · Polish 1:1 (8 bis) planifié** | **P0** |
-| **C. Accueil `/home` 100 % rempli (CDA, iCoffin, MP3)** | Phases 9–11 | En cours (Phase 9 faite : carrousel CDA 4 slides) | **P1** |
+| **C. Accueil `/home` 100 % rempli (CDA, iCoffin, MP3)** | Phases 9–11 | En cours (Phase 9 faite : carrousel CDA 4 slides · Phase 10 faite : 24 icônes iCoffin + /scream_deck/xml) | **P1** |
 | **D. 21+ Mini-Jeux Officiels (`/games`)** | Phases 12–14 | Partiel (6/24 testés en live) | **P1** |
 | **E. 6 Onglets Menu 100 % Interactifs (sans modales génériques)** | Phases 15–20 | En cours (Fearbook 70 %, 5 autres à refondre) | **P1** |
 | **F. Vidéos G1, Persistance `profile.json` & VF** | Phases 21–23 | À faire | **P2** |
@@ -115,9 +115,9 @@
 
 ## Phase 10 — iCoffin complet (avatars + réponses)
 **Objectif :** remplir les portraits manquants de l'iCoffin (`icon_twitter_*.png`) et rendre les réponses fonctionnelles.
-- [ ] Générer les portraits carrés exacts `/files/icon_twitter_<perso>_0.png` à partir des portraits officiels G1 déjà en local (dimensions exactes attendues par `home_content.swf`).
-- [ ] Brancher `/scream_deck/xml` et `POST /scream_deck/reply` sur `data/profile.json` (Phase 22).
-- **Critère de fin :** 100 % des avatars iCoffin s'affichent sans cadre vide, 0 404 `/files/icon_twitter_*`.
+- [x] Générer les portraits carrés exacts `/files/icon_twitter_<perso>_0.png` (24/24, y compris Clawdeen via son skullette officiel) à partir des portraits officiels G1 déjà en local — dimensions 100×100, PNG, recadrage centré.
+- [x] Brancher `/scream_deck/xml` et `POST /scream_deck/reply` sur `server.mjs` (persistance réelle sur `data/profile.json` à la Phase 22).
+- **Critère de fin :** 100 % des avatars iCoffin s'affichent sans cadre vide, 0 404 `/files/icon_twitter_*`, `verify-site.mjs` 100 % vert, vérifié en live dans le navigateur (0 erreur console).
 
 ## Phase 11 — Cartes Promos, School Spirit Meter & Audio `LISTEN`
 **Objectif :** restaurer les 4 vignettes promos de `/home`, le compteur School Spirit et la musique de fond `LISTEN`.

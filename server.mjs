@@ -188,6 +188,11 @@ const server = http.createServer(async (req, res) => {
     res.end('{"cc":"FR"}');
     return;
   }
+  if (urlPath === '/scream_deck/xml') {
+    res.writeHead(200, { 'Content-Type': 'application/xml; charset=utf-8' });
+    res.end('<?xml version="1.0" encoding="UTF-8"?><screamDeck><status>ok</status><msg>Welcome to the iCoffin.</msg></screamDeck>');
+    return;
+  }
   if (urlPath === '/user/update/resource' || urlPath === '/scream_deck/reply' || urlPath === '/polls/xml/update') {
     res.writeHead(200, { 'Content-Type': 'application/xml; charset=utf-8' });
     res.end('<?xml version="1.0" encoding="UTF-8"?><response><status>ok</status></response>');
