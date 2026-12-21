@@ -193,6 +193,11 @@ const server = http.createServer(async (req, res) => {
     res.end('<?xml version="1.0" encoding="UTF-8"?><screamDeck><status>ok</status><msg>Welcome to the iCoffin.</msg></screamDeck>');
     return;
   }
+  if (urlPath === '/promo/xml') {
+    res.writeHead(200, { 'Content-Type': 'application/xml; charset=utf-8' });
+    res.end('<?xml version="1.0" encoding="UTF-8"?><promos><promo id="1" title="Monster High Fright Song" image="/files/promo_1.jpg" link="/home"/><promo id="2" title="We Are Monster High" image="/files/promo_2.jpg" link="/home"/><promo id="3" title="School Spirit Meter" image="/files/promo_3.jpg" link="/athletics"/><promo id="4" title="Digital Fearbook" image="/files/promo_4.jpg" link="/fearbook"/></promos>');
+    return;
+  }
   if (urlPath === '/user/update/resource' || urlPath === '/scream_deck/reply' || urlPath === '/polls/xml/update') {
     res.writeHead(200, { 'Content-Type': 'application/xml; charset=utf-8' });
     res.end('<?xml version="1.0" encoding="UTF-8"?><response><status>ok</status></response>');
